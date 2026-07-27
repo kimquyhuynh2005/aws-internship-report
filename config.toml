@@ -20,6 +20,8 @@ home = [ "HTML", "RSS", "JSON"]
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
+  disableLandingPageButton = true
+  disableSearch = false
 
 [Languages]
 [Languages.en]
